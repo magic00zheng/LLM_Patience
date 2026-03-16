@@ -19,7 +19,7 @@ MODELS = {
     "deepseek-chat": {
         "provider": "openai_compat",
         "base_url": os.getenv("DEEPSEEK_BASE_URL", "https://api.deepseek.com"),
-        "api_key": os.getenv("DEEPSEEK_API_KEY", "sk-3b40c46b99224ff49258779f19f41396"),  #
+        "api_key": os.getenv("DEEPSEEK_API_KEY", ""),  #
         "model": "deepseek-chat",
         "max_retries": 3,
         "timeout": (10, 180),
